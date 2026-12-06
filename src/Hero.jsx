@@ -46,7 +46,7 @@ export default function Hero() {
   const y3 = useTransform(scrollYProgress, [0, 1], [0, -70]);
   const ty = useTransform(scrollYProgress, [0, 1], [0, 70]);
   return (
-    <section ref={ref} id="top" className="relative overflow-hidden pb-[150px] pt-[120px] sm:pt-[150px]">
+    <section ref={ref} id="top" className="relative overflow-hidden pb-[130px] pt-[120px] sm:pb-[150px] sm:pt-[150px]">
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 grid h-[100px] grid-rows-[12px_12px_12px_1fr]">
         <div className="bg-mint3" /><div className="bg-mint2" /><div className="bg-[#7fe3b5]" /><div className="bg-deep" />
       </div>
@@ -65,7 +65,7 @@ export default function Hero() {
             <a href="#next" className="inline-flex h-[50px] items-center justify-center rounded-full border border-line bg-white/70 px-7 text-[15px] font-medium transition hover:border-deep/30">The next five hooks</a>
           </div>
         </motion.div>
-        <div className="relative mx-auto h-[520px] w-full max-w-[520px] sm:h-[620px]">
+        <div className="relative mx-auto h-[450px] w-full max-w-[520px] sm:h-[620px]">
           <Tile s={SHORTS[1]} delay={0.35} style={{ y: y1, rotate: -6 }} className="left-[2%] top-[70px] w-[44%]" />
           <Tile s={SHORTS[2]} delay={0.5} style={{ y: y3, rotate: 6 }} className="right-[2%] top-[90px] w-[44%]" />
           <Tile s={SHORTS[0]} delay={0.2} style={{ y: y2 }} className="left-[25%] top-0 z-10 w-[50%]" />
